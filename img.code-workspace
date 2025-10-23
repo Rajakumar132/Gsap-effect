@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"name": "img",
+			"path": "../../../Downloads/img"
+		},
+		{
+			"name": "Gsap-effect",
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Gsap-effect"
+	}
+}
